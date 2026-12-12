@@ -18,5 +18,5 @@ A classic, interactive two-player dice game built with **HTML5**, **CSS3**, and 
 No build tools or dependencies are required. Simply clone the repository and open `index.html` in your browser:
 
 ```bash
-git clone [https://github.com/PARSAengine/pig-game-js.git](https://github.com/YOUR_USERNAME/pig-game-js.git)
+git clone [https://github.com/PARSAengine/pig-game-js.git](https://github.com/PARSAengine/pig-game-js.git)
 cd pig-game-js
